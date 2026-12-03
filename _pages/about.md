@@ -14,8 +14,6 @@ My research interests include 3D computer vision, Gaussian Splatting, computer g
 
 During my master's, I was very fortunate to be advised by [Prof. Jianwei Guo](https://jianweiguo.net/) and [Prof. Xiaopeng Zhang](https://people.ucas.ac.cn/~zhangxiaopeng?language=en) at the [NLPR Lab](https://nlpr-web.ia.ac.cn/en/), Institute of Automation, Chinese Academy of Sciences (now merged into [MAIS Lab](https://mais.ia.ac.cn/)).
 
-Before graduate school, I spent six years in industry as an algorithm engineer at [Tingyun](https://www.tingyun.com/), working on time-series forecasting and anomaly detection.
-
 **I'm looking for research internships for Summer 2027.** Feel free to reach out!
 
 News
