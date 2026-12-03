@@ -25,6 +25,7 @@ Research experience
 ======
 
 * Sep 2024 – Present: Graduate Research Assistant, [CVISS Lab](https://cviss.net/), University of Waterloo
+  * Interactive 3D instance segmentation of particles in micro-CT via Gaussian Splatting (3DV 2027)
   * Learnable deformable kernels for 2D Gaussian Splatting (NeurIPS 2026)
   * LiDAR-incorporated structured 3D Gaussian Splatting with a handheld LiDAR-camera scanner (ISPRS Congress 2026)
   * Floater removal for 3D Gaussian Splatting with attention-based transformers
