@@ -5,6 +5,7 @@ permalink: /publication/2026-12-03-particlesplat
 excerpt: 'Interactive 3D particle segmentation in micro-CT at an order of magnitude lower per-query cost than volumetric methods, trained without any 3D annotation'
 date: 2026-12-03
 venue: 'International Conference on 3D Vision (3DV)'
+year: 2027
 author: '<b>Huibin Li</b>, Chul Min Yeum'
 ---
 
