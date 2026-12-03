@@ -21,6 +21,7 @@ Before graduate school, I spent six years in industry as an algorithm engineer a
 News
 ======
 * **Oct 2026**: [Warp-2DGS: Learnable Warped Kernels for 2D Gaussian Splatting](/publication/2026-10-22-warp-2dgs) is accepted to **NeurIPS 2026** as a **Spotlight**! [[Project page](https://matt-v50.github.io/Warp-2DGS/)] [[Code](https://github.com/Matt-V50/Warp-2DGS)]
+* **Jun 2026**: [Structured-Li-GS](/publication/2026-06-25-structured-li-gs), LiDAR-incorporated structured 3D Gaussian Splatting, is published at **ISPRS Congress 2026**. [[arXiv](https://arxiv.org/abs/2606.27509)]
 * **Sep 2024**: Started my PhD at the University of Waterloo.
 * **Feb 2024**: [SfmCAD](/publication/2024-02-17-sfm-cad) is accepted to **CVPR 2024**.
 

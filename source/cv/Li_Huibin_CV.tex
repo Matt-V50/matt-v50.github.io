@@ -1,0 +1,123 @@
+% Public CV for matt-v50.github.io — run `make` in this folder (builds into build/, copies the PDF to ../../assets/cv/)
+\documentclass[10pt]{article}
+\usepackage[letterpaper,hmargin=0.6in,vmargin=0.40in]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Heros}
+\usepackage{fontawesome5}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{muted}{HTML}{5A5A5A}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\linespread{1.0}
+
+\titleformat{\section}{\large\bfseries\scshape\color{accent}}{}{0pt}{}[\vspace{-0.6ex}\color{accent}\rule{\linewidth}{0.6pt}]
+\titlespacing*{\section}{0pt}{1.0ex}{0.2ex}
+\setlist[itemize]{leftmargin=1.4em,topsep=1pt,itemsep=0pt,parsep=0pt,label=\textbullet}
+
+% \entry{Title}{Location / date}{Subtitle}{Right subtitle}
+\newcommand{\entry}[4]{%
+  \begin{tabularx}{\linewidth}{@{}X r@{}}
+    \textbf{#1} & {\color{muted}#2} \\
+    \ifx&#3&\else\textit{#3} & {\color{muted}\small #4} \\\fi
+  \end{tabularx}\par\vspace{-0.4ex}}
+\newcommand{\me}{\textbf{Huibin Li}}
+
+\begin{document}
+
+\begin{center}
+  {\Huge\bfseries Huibin (Matt) Li}\par\vspace{0.3ex}
+  {\color{muted}PhD Student $\cdot$ CVISS Lab $\cdot$ University of Waterloo}\par\vspace{0.3ex}
+  {\small\color{muted}3D Computer Vision $\cdot$ Neural Rendering $\cdot$ Gaussian Splatting $\cdot$ 3D Generative Models}\par\vspace{0.6ex}
+  \small
+  \faEnvelope\ \href{mailto:h844li@uwaterloo.ca}{h844li@uwaterloo.ca} \quad
+  \faHome\ \href{https://matt-v50.github.io}{matt-v50.github.io} \quad
+  \faGithub\ \href{https://github.com/Matt-V50}{Matt-V50} \quad
+  \faLinkedin\ \href{https://www.linkedin.com/in/huibin-li-206232200}{huibin-li}
+\end{center}
+
+\section{Education}
+\entry{University of Waterloo}{Waterloo, Canada \quad Sep 2024 -- Present}
+      {Ph.D. in Structures, Mechanics \& Construction Engineering}{}
+\begin{itemize}
+  \item Advisor: Prof.\ Chul Min Yeum, CVISS Lab
+  \item Research: 3D Gaussian Splatting for scene reconstruction and understanding
+\end{itemize}
+\vspace{0.3ex}
+\entry{University of Chinese Academy of Sciences (UCAS)}{Beijing, China \quad Sep 2021 -- Jun 2024}
+      {M.Eng.\ in Electronic and Information Engineering (Artificial Intelligence)}{GPA 3.87/4}
+\begin{itemize}
+  \item Advisor: Prof.\ Jianwei Guo, Institute of Automation, Chinese Academy of Sciences
+  \item Thesis: High-quality automatic texture reconstruction and intelligent generation for 3D digital content production
+\end{itemize}
+\vspace{0.3ex}
+\entry{Yancheng Institute of Technology}{Jiangsu, China \quad Sep 2011 -- May 2015}
+      {B.S.\ in Computer Science}{Top 10\%}
+
+\section{Publications}
+\begin{itemize}[itemsep=2pt]
+  \item \me, Chul Min Yeum.
+        \textbf{Warp-2DGS: Learnable Warped Kernels for 2D Gaussian Splatting.}
+        \textit{Conference on Neural Information Processing Systems (NeurIPS)}, 2026. \textbf{\color{accent}Spotlight.}
+        {\small [\href{https://matt-v50.github.io/Warp-2DGS/}{Project page}]
+        [\href{https://github.com/Matt-V50/Warp-2DGS}{Code}]}
+  \item Huaiyuan Weng, \me, Chul Min Yeum.
+        \textbf{Structured-Li-GS: Structured 3D Gaussians Splatting with LiDAR Incorporation and Spatial Constraints.}
+        \textit{ISPRS Congress}, 2026.
+        {\small [\href{https://arxiv.org/abs/2606.27509}{arXiv}]}
+  \item Pu Li, Jianwei Guo, \me, Bedrich Benes, Dong-Ming Yan.
+        \textbf{SfmCAD: Unsupervised CAD Reconstruction by Learning Sketch-based Feature Modeling Operations.}
+        \textit{IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}, 2024.
+        {\small [\href{https://github.com/BunnySoCrazy/SfmCAD}{Code}]}
+\end{itemize}
+
+\textbf{Patent}
+\begin{itemize}
+  \item CN112116381A: Monthly active user prediction method based on LSTM neural network, storage medium and computer equipment.
+\end{itemize}
+
+\section{Research Experience}
+\entry{Graduate Research Assistant, CVISS Lab, University of Waterloo}{Sep 2024 -- Present}{}{}
+\begin{itemize}
+  \item Learnable warped kernels for 2D Gaussian Splatting that suppress Gibbs artifacts (NeurIPS 2026 Spotlight)
+  \item Floater removal for 3D Gaussian Splatting with attention-based transformers
+  \item Interactive oriented bounding box extraction from 3D Gaussian Splatting for scene understanding
+\end{itemize}
+\vspace{0.3ex}
+\entry{Graduate Research Assistant, Institute of Automation, Chinese Academy of Sciences}{Sep 2021 -- Jun 2024}{}{}
+\begin{itemize}
+  \item UV texture reconstruction for 3D meshes with deep learning, improving LPIPS and PSNR over baselines
+  \item Diffusion-based text-guided texture generation for 3D assets
+\end{itemize}
+
+\section{Industry Experience}
+\entry{Research Intern, AI Lab, Well-Link Times}{Beijing, China \quad Nov 2023 -- Aug 2024}{}{}
+\begin{itemize}
+  \item Applied diffusion models to generate high-quality texture maps for 3D models, improving LPIPS and PSNR
+  \item Built interactive Blender add-ons for 3D modeling, reducing game asset creation time from days to minutes
+  \item Developed an LLM-based prompt enhancement system, cutting average prompt length from 75 to 5 words
+\end{itemize}
+\vspace{0.3ex}
+\entry{Algorithm Engineer, Tingyun}{Beijing, China \quad Apr 2015 -- Jul 2021}{}{}
+\begin{itemize}
+  \item Built LSTM-based time-series forecasting of monthly active users for capacity planning
+  \item Designed an entropy-based URL aggregation algorithm, reducing storage requirements by 95\%
+  \item Developed real-time anomaly detection for high-dimensional application performance metrics
+\end{itemize}
+
+\section{Teaching \& Talks}
+\begin{itemize}
+  \item Teaching Assistant, CIVE 221, University of Waterloo, Fall 2026
+  \item \textit{The development and future of large models}, invited talk, China University of Political Science and Law, Dec 2023
+  \item \textit{Popular science on large models}, invited talk, Youth Science and Technology Innovation Salon, UCAS, Jan 2024
+\end{itemize}
+
+\section{Skills}
+Python, C++, CUDA, JavaScript/TypeScript, Java, SQL $\cdot$ PyTorch, Blender, Git, Docker, Linux
+
+\end{document}

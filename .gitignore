@@ -13,3 +13,6 @@ package-lock.json
 
 .history
 .vscode
+
+# Build output for sources under source/ (e.g. source/cv)
+source/*/build/

@@ -163,6 +163,7 @@ exclude:
   - Rakefile
   - assets/js/_main.js
   - assets/js/plugins
+  - source
   - assets/js/vendor
   - config
   - gulpfile.js
